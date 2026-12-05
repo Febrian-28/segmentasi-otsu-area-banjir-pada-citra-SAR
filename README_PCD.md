@@ -263,3 +263,11 @@ File CSV dapat dibuka menggunakan Microsoft Excel, LibreOffice Calc, atau aplika
 ## 10. Penutup
 
 Proyek ini digunakan untuk mempelajari penerapan filtering citra dan segmentasi area banjir melalui perbandingan Mean Filter, Gaussian Filter, dan Otsu Thresholding. Hasil pengujian diharapkan dapat memberikan gambaran mengenai pengaruh konfigurasi filter terhadap kualitas citra serta ketepatan segmentasi berdasarkan *ground truth mask*.
+Ketersediaan Dataset
+Dataset yang digunakan dalam penelitian ini terdiri atas 290 citra banjir dan 290 ground truth mask. Dataset tidak disertakan secara langsung dalam repository GitHub karena ukuran dan jumlah file yang cukup besar.
+
+Untuk menjalankan eksperimen menggunakan data asli, pengguna perlu menyediakan dataset secara terpisah dengan struktur folder Image/ dan Mask/. Kedua folder tersebut harus ditempatkan pada direktori yang sama dengan notebook eksperimen.
+
+Setiap citra harus memiliki pasangan ground truth mask yang sesuai agar proses filtering, segmentasi, dan evaluasi dapat berjalan dengan benar.
+
+Repository ini menyediakan kode program, dokumentasi, metadata, serta beberapa hasil eksperimen sebagai bahan pembelajaran dan referensi implementasi penelitian. dapat di dowloand lewat link ini dulu https://www.kaggle.com/datasets/faizalkarim/flood-area-segmentation
