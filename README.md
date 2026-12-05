@@ -1,1 +1,0 @@
-# segmentasi-otsu-area-banjir-pada-citra-SAR
