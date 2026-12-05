@@ -137,8 +137,8 @@ Hasil segmentasi dibandingkan dengan *ground truth mask* menggunakan empat metri
 Struktur utama arsip proyek:
 
 ```text
-kode final pcd/
-├── Eksperimen_PCD_Mean_Gaussian_Otsu_Otomatis.ipynb
+kode citra pada area banjir/
+├── Eksperimen citra banjir_pcd_.ipynb
 ├── metadata.csv
 ├── Image/
 │   ├── 0.jpg
